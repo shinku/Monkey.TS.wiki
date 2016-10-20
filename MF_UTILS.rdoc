@@ -1,4 +1,5 @@
-MF_UTILS 工具扩展常用浏览器操作功能
+=MF_UTILS   
+MONKEY工具  
 =cookie  
 ==设置COOKIE  
 ===MF_UTILS.setCookie  
@@ -22,6 +23,41 @@ SAMPLE：
  abcd123  
   
 
+== 删除COOKIE  
+===MF_UTILS.removeCookie  
+参数:  
+   name:string  
+SAMPLE:  
+  MF_UTILS.removeCookie('userid')  
+删除键为userid的cookie内容   
+  
+  
+==获取url的request参数  
+=== MF_UTILS.getQuest  
+参数：  
+  name:string  
+SAMPLE:  
+  var username=MF_UTILS.getQuest('username');  
+  console.log(username);   
+==手机正则表达式（常用项）  
+===MF_UTILS.isTel  
+参数：  
+   tel:string  
+SAMPLE：  
+  var tel='13412121212112';  
+  console.log(MF_UTILS.isTel(tel));  
+==合并object对象  
+===MF_UTILS.contact:any  
+参数:  
+ a:any  
+ b:any
+SAMPLE:  
+ var a={name:'shin'};
+ var b={sex:'male'};  
+ var c=MF_UTILS.contact(a,b);  
+ console.log(c);  
+ 输出：  
+ {name:'shin',sex:'male'}
 
 
 
