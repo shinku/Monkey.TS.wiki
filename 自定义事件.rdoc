@@ -1,0 +1,6 @@
+=MF_EVENT.EventDispatcher  
+事件发布类  
+
+=MF_EVENT.Event
+事件类  
+
