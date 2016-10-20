@@ -1,0 +1,63 @@
+= MF_Loading
+== 用于管理页面资源的加载，包括页面常规资源：  
+* * img
+* * video
+* * audio
+
+==父类：MF_EVENT.EventDispatcher  
+===构造函数：  
+  constructor({  
+  LDpage:是否加载页面的所有资源;通常为 false；boolean类型；,  
+  LDup:加载过程中调用的函数；function 类型,  
+  LDsuccess:加载完成后调用的函数；function 类型,  
+  LDtween:loading 的百分比的进度显示是否有过度效果；boolean 类型  
+  })
+===addImgSheet:Array  
+添加图片动画帧 参数imgPrefix,imgType,start,length,step,mask    
+参数：  
+  arg:any  
+  object 对象  
+  object 对象数据结构如下：  
+  {imgPrefix：图片资源路径前缀；string 类型     
+  imgType：图片类型;'png'/'jpg';string 类型      
+  start：资源开始加载的索引值；number 类型    
+  length：一共加载的资源的数量；number 类型   
+  step：资源加载是否需要按顺序跳着加载;number 类型   
+  mask：资源序列加载所需前缀掩码；string 类型    
+  }  
+===start:void  
+开始加载  
+参数:  
+ 无  
+
+SAMPLE： 
+  var loading=new MF_Loading({
+    LDpage:false,  
+    LDup:handleLoading,  
+    LDsuccess:handleLoaded,  
+    LDtween:false
+  })；  
+  var sheetarr= loading.addImgSheet({  
+  imgPrefix:'img/bird_',  
+  imgType:'png',    
+  start:1,  
+  length:100,    
+  step:2,    
+  mask:'00000'  
+  });      
+  function handleLoading(e){  
+    console.log("loading "+e+"%")；  
+  };  
+  function handleLoaded(e){  
+    console.log('loaded');
+  }
+案例解释：  
+  /*  
+  新建一个资源加载对象，从img文件夹中加载从bird_00001.png到 bird_00100.png 的图片资源，跳2帧加载 。意为loading的顺序为
+  bird_00001.png ->bird_00003.png ->bird_00005.png直到bird_00100.png,  
+  如果step值为3，loading的顺序为bird_00001.png->bird_00004.png ->bird_00007.png直到bird_00099.png。  
+  mask的值根据文件序列前缀定义，常规序列帧导出软件比如After Effect 导出序列帧对于资源排序都会有格式。  
+  比如最终导出100张序列帧, 序列帧前缀的索引部分从 000-100,mask的值为'000'.     
+  导出1000张序列帧,序列帧前缀的索引部分从 0000-1000,mask的值为'0000'     
+  */  
+
