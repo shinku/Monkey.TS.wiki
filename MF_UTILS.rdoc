@@ -1,0 +1,28 @@
+MF_UTILS 工具扩展常用浏览器操作功能
+=cookie  
+==设置COOKIE  
+===MF_UTILS.setCookie  
+参数：  
+   name:string    
+   value:any     
+   time:number   
+      
+SAMPLE：  
+  MF_UTILS.setCookie('userid','abcd123')  
+将cookie中的userid的值设置成abcd123  
+  MF_UTILS.setCookie('userid','abcd123',1000)  
+将cookie中的userid的值设置成abcd123,缓存1000毫秒            
+==获取COOKIE  
+===MF_UTILS.getCookie 
+参数：  
+   name:string     
+SAMPLE：  
+ console.log(MF_UTILS.getCookie('userid'))
+ 输出：
+ abcd123  
+  
+
+
+
+
+
