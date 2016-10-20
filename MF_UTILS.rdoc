@@ -2,7 +2,7 @@
 MONKEY工具  
 =cookie  
 ==设置COOKIE  
-===MF_UTILS.setCookie  
+===MF_UTILS.setCookie:void  
 参数：  
    name:string    
    value:any     
@@ -14,7 +14,7 @@ SAMPLE：
   MF_UTILS.setCookie('userid','abcd123',1000)  
 将cookie中的userid的值设置成abcd123,缓存1000毫秒            
 ==获取COOKIE  
-===MF_UTILS.getCookie 
+===MF_UTILS.getCookie:void 
 参数：  
    name:string     
 SAMPLE：  
@@ -24,7 +24,7 @@ SAMPLE：
   
 
 == 删除COOKIE  
-===MF_UTILS.removeCookie  
+===MF_UTILS.removeCookie:void  
 参数:  
    name:string  
 SAMPLE:  
@@ -33,14 +33,14 @@ SAMPLE:
   
   
 ==获取url的request参数  
-=== MF_UTILS.getQuest  
+=== MF_UTILS.getQuest:string  
 参数：  
   name:string  
 SAMPLE:  
   var username=MF_UTILS.getQuest('username');  
   console.log(username);   
 ==手机正则表达式（常用项）  
-===MF_UTILS.isTel  
+===MF_UTILS.isTel:Boolean  
 参数：  
    tel:string  
 SAMPLE：  
