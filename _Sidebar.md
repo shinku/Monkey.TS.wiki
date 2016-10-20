@@ -1,2 +1,5 @@
 工具条目：
 MF_UTILS
+MF_VFILE
+MF_FaceTouch
+MF_DEVICE
