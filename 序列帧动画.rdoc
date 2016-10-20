@@ -1,5 +1,13 @@
 =MF_animateImages  
 MF_animateImages 用于控制序列帧的播放  
+
+序列帧控制需要借助于序列帧序列数组（imgList）    
+
+序列帧数组序列需要通过MF_Loading类加载   
+
+案例详见 案例调用页面  
+
+
  
 ==父类：  MF_EVENT.EventDispatcher  
 MF_animateImages 不做为实例化的类使用，用于相关动画子类的继承。
