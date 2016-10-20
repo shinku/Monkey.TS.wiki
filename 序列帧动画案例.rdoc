@@ -1,10 +1,12 @@
 =案例： 
+ //初始化loading对象  
  var loading=new MF_Loading({
   LDpage:false,  
   LDup:handleLoading,  
   LDsuccess:handleLoaded,  
   LDtween:false
  })；  
+  //新建序列化对象数组，用于存放序列帧序列  
  var sheetarr= loading.addImgSheet({  
    imgPrefix:'img/bird_',  
    imgType:'png',    
@@ -13,13 +15,16 @@
    step:2,    
    mask:'00000'  
  });     
+ //定义该序列帧加载的loading 函数  
  function handleLoading(e){  
   console.log("loading "+e+"%")；  
  };  
+ //定义该序列帧加载的loaded 函数  
  function handleLoaded(e){  
-   initAnimation();
+   initAnimation();//加载完成后初始化动画
  };  
  function initAnimation(){  
+  //新建动画对象，动画在canvas上实现，动画元素的父级对象为id为showAni的dom元素；序列帧数组为sheetarr    
   var sprite=new MF_animateSheet({  
     parents:document.getElementById("showAni"),  
     type:"canvas",  
