@@ -1,0 +1,54 @@
+=MF_animateImages  
+MF_animateImages 用于控制序列帧的播放  
+ 
+==父类：  MF_EVENT.EventDispatcher  
+MF_animateImages 不做为实例化的类使用，用于相关动画子类的继承。
+==方法介绍  
+===构造函数：  
+  constructor({    
+    parents:父级容器目标对象;dom元素/jquery对象；dom元素或者jquery 类型；   
+    type：播放的形式;"img"/"canvas",string 类型；         
+    widht:动画的宽度；number 类型，     
+    height:动画高的高度；number 类型，    
+    imgList：加载完成图片数组；Array数组类型，    
+    step：播放序列帧步长；number 类型，  
+    times：播放间隔时间；number 类型；,  
+    loop:循环播放；boolean类型  
+  });  
+
+=== toProgress：void    
+方法解释：设置播放进度  
+
+参数：  
+ n:number    
+
+===setStart：void  
+方法解释：设置播放开始帧的位置  
+
+参数：  
+ n:number  
+
+===setEnd：void  
+方法解释：设置播放停止的帧的位置  
+参数：  
+ n:number  
+===play：void  
+方法解释：开始播放  
+
+参数：  
+ 无  
+===pause：void  
+方法解释：暂停播放  
+
+参数：  
+ 无 
+==stop：void  
+方法解释:停止播放  
+
+参数:  
+ 无  
+===remove：void  
+方法解释:移除该对象；类似于jquery里的remove方法  
+
+参数：  
+ 无  
