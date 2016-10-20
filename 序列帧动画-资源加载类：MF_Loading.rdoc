@@ -28,7 +28,11 @@
 ===start:void  
 开始加载  
 参数:  
- 无  
+ 无 
+===isLoad:boolean  
+是否已经加载完成  
+参数：  
+ 无 
 
 SAMPLE： 
   var loading=new MF_Loading({
