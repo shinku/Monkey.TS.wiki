@@ -1,0 +1,33 @@
+=案例： 
+ var loading=new MF_Loading({
+  LDpage:false,  
+  LDup:handleLoading,  
+  LDsuccess:handleLoaded,  
+  LDtween:false
+ })；  
+ var sheetarr= loading.addImgSheet({  
+   imgPrefix:'img/bird_',  
+   imgType:'png',    
+   start:1,  
+   length:100,    
+   step:2,    
+   mask:'00000'  
+ });     
+ function handleLoading(e){  
+  console.log("loading "+e+"%")；  
+ };  
+ function handleLoaded(e){  
+   initAnimation();
+ };  
+ function initAnimation(){  
+  var sprite=new MF_animateSheet({  
+    parents:document.getElementById("showAni"),  
+    type:"canvas",  
+    width:640,  
+    height:1080,  
+    imgList:sheetarr,  
+    times:140  
+  });   
+ }
+ loading.start();  
+  
