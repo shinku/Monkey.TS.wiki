@@ -28,6 +28,7 @@
     imgList:sheetarr,  
     times:140  
   });   
+  sprite.play();  
  }
  loading.start();  
   
