@@ -1,0 +1,3 @@
+=MF_animateSheet  
+用于播放图片帧序列
+==父类：MF_animateImages  
