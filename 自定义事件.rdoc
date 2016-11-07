@@ -1,6 +1,18 @@
 =MF_EVENT.EventDispatcher  
 事件发布类  
 
+===构造函数  
+  constract(){}
+
+===事件侦听  
+  addEventListener(eventtype:string,fun:Function)  
+
+===事件发布  
+  dispatchEvent(event:MF_EVENT.Event)  
+
+
 =MF_EVENT.Event
 事件类  
+===构造函数  
+  constructor(type:string, data:any=null) {}
 
