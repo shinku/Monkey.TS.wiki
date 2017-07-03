@@ -30,4 +30,4 @@ construct(name){
             console.log(e.data);
         }`
 
-e.data为一个MF_Point对象
+e.data为一个[MF_Point](https://github.com/shinku/Monkey.TS/wiki/MF_Point)对象
