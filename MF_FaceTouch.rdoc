@@ -8,7 +8,8 @@ construct(name){
 ### 参数介绍：
 * name：div的id名
 ## 使用方式
-`       var fc=new MF_FACETOUCH('TEST');
+`       
+        var fc=new MF_FACETOUCH('TEST');
         //单点移动
         fc.addEventListener('tapmove',handleMove);
         function handleMove(e)
