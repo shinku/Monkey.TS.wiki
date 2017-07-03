@@ -8,28 +8,24 @@ construct(name){
 ### 参数介绍：
 * name：div的id名
 ## 使用方式
-`var fc=new MF_FaceTouch('divcontent');
-
-//触屏结束之后调用
-fc.addEventListener('tapend',handletapend);
-
-function handletapstart(e)
-
-{
-
-console.log(e.data);
-
-}
-//单点手势移动过程中调用
-fc.addEventListaner('tapmove',handleTapMove);
-function handleTapMove(e)
-{
-console.log(e.data);
-}
-//两点触控，旋转和缩放时候调用
-fc.addEventListener('taprotate',handleTapRotate);
-function handleTapRotate(e)
-{
-console.log(e.data);
-}`
+ var fc=new MF_FACETOUCH('TEST');
+        //单点移动
+        fc.addEventListener('tapmove',handleMove);
+        function handleMove(e)
+        {
+            console.log(e.data);
+        }
+        //滑屏手势终止
+        fc.addEventListener('tapend',handleEnd);
+        function handleEnd(e){
+            console.log('end');
+            console.log(e.data);
+        };
+        //旋转以及缩放
+        fc.addEventListener('taproate',handleRotate);
+        function handleRotate(e)
+        {
+            console.log('rotate');
+            console.log(e.data);
+        }
 e.data为一个MF_Point对象
