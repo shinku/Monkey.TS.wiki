@@ -9,11 +9,16 @@ construct(name){
 * name：div的id名
 ## 使用方式
 `var fc=new MF_FaceTouch('divcontent');
+
 //触屏结束之后调用
 fc.addEventListener('tapend',handletapend);
+
 function handletapstart(e)
+
 {
+
 console.log(e.data);
+
 }
 //单点手势移动过程中调用
 fc.addEventListaner('tapmove',handleTapMove);
