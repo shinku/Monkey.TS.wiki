@@ -8,7 +8,7 @@ construct(name){
 ### 参数介绍：
 * name：div的id名
 ## 使用方式
-var fc=new MF_FaceTouch('divcontent');
+`var fc=new MF_FaceTouch('divcontent');
 //触屏结束之后调用
 fc.addEventListener('tapend',handletapend);
 function handletapstart(e)
@@ -26,6 +26,5 @@ fc.addEventListener('taprotate',handleTapRotate);
 function handleTapRotate(e)
 {
 console.log(e.data);
-}
-
+}`
 e.data为一个MF_Point对象
