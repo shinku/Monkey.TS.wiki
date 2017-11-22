@@ -37,35 +37,32 @@ MF_ImageScrollControler直接集成了手势，实现图片上传，缩放，旋
 
 **sample：**
 
-<div id='uploader'></div>
+`var img=new MF_ImageScrollControler(document.getElementById('uploader'),750,600);`
 
-<div id="submit"></div>
+`img.addEventListener("fileloaded",function(e){`
 
-<div id="getImg"></div>
+	`console.log(e);`
 
-<img id="imgplace" />
+	`alert('fileloaded');`
 
-var img=new MF_ImageScrollControler(document.getElementById('uploader'),750,600);
+`})`
+`//MF_ImageScrollControler 发布 fileload事件，侦听后调用`
 
-img.addEventListener("fileloaded",function(e){
+`var logo=new Image();`
 
-console.log(e);
+`logo.src='http://www.lorealparis-mediacenter.com/Content/Front/loreal/images/logo_1.jpg';`
 
-alert('fileloaded');
+`img.addLayer(logo,200,0);//增加图片覆盖物`
 
+`$("#submit").bind("click",function(){ `
 
-})
+	`img.load(); `
 
-//MF_ImageScrollControler 发布 fileload事件，侦听后调用
+`});`
+`//点击submit按钮是资源开始加载`
 
-var logo=new Image();
+`$("#getImg").bind("click",function(){`
 
-logo.src='http://www.lorealparis-mediacenter.com/Content/Front/loreal/images/logo_1.jpg';
+	`document.getElementById("imgplace").src=img.pngData; `
 
-img.addLayer(logo,200,0);//增加图片覆盖物
-
-$("#submit").bind("click",function(){ img.load(); });
-
-//点击submit按钮是资源开始加载
-
-$("#getImg").bind("click",function(){ document.getElementById("imgplace").src=img.pngData; })
+`})`
