@@ -29,6 +29,9 @@ fileload事件：
 
 资源加载完成后发布，在addEventListener中注册侦听
 
+drawcomplete事件
+
+画布完成绘制之后事件发布，在addEventListener中注册侦听
 
 **模块功能介绍：**
 
