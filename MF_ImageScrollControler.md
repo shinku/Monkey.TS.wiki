@@ -2,7 +2,7 @@
 ## 父级：[MF_ImageScroller](https://github.com/shinku/Monkey.TS/wiki/MF_ImageScroller)
 ##构造函数
 
-`constructor(_boxnametag:any,width:number,height:number,useFc:Boolean=true) {}`
+`constructor(_boxnametag:any,width:number,height:number,useFc:Boolean=true,rate=1) {}`
 
 参照父级参数介绍
 
@@ -22,6 +22,10 @@ x：覆盖物x坐标（left）
 
 y：覆盖物y坐标（top）
 
+CanvasFilleStyle set方法
+'cover'/'normal'
+cover ：图片做裁剪，已达到布满容器的效果
+normal:完整地显示图片，容器边缘会出现黑边
 
 **事件**
 
