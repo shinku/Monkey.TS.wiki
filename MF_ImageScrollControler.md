@@ -22,9 +22,12 @@ x：覆盖物x坐标（left）
 
 y：覆盖物y坐标（top）
 
-CanvasFilleStyle set方法
-'cover'/'normal'
+`CanvasFilleStyle set方法`
+
+`'cover'/'normal'`
+
 cover ：图片做裁剪，已达到布满容器的效果
+
 normal:完整地显示图片，容器边缘会出现黑边
 
 **事件**
@@ -53,6 +56,9 @@ MF_ImageScrollControler直接集成了手势，实现图片上传，缩放，旋
 	`alert('fileloaded');`
 
 `})`
+
+`img.CanvasFilleStyle='cover';`
+
 `//MF_ImageScrollControler 发布 fileload事件，侦听后调用`
 
 `var logo=new Image();`
