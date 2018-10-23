@@ -34,6 +34,18 @@ x：覆盖物x坐标（left）
 
 y：覆盖物y坐标（top）
 
+`addBackGround(img,x,y)`
+
+方法介绍：增加背景
+
+参数介绍：
+
+img：img对象或者新建 Image
+
+x：覆盖物x坐标（left）
+
+y：覆盖物y坐标（top）
+
 
 `CanvasFilleStyle set方法`
 
